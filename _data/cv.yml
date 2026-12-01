@@ -1,189 +1,208 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Seonho An
+  label: Ph.D. Student in School of Computing, KAIST
+  email: asho1@kaist.ac.kr
+  location: Daejeon, South Korea
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: "Ph.D. student in InfoLab, School of Computing at KAIST (Advisor: Prof. Min-Soo Kim), researching Information Retrieval, Advanced/Graph RAG, and Agent Memory."
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: asmath472
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: seonho-an-bb7250210
+    - network: X
+      username: qtasfagzcb
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: KAIST (Korea Advanced Institute of Science and Technology)
+        location: Daejeon, South Korea
+        url: https://www.kaist.ac.kr/en/
+        area: School of Computing
+        studyType: Ph.D.
+        start_date: 2025-03
+        end_date: Present
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Lab: InfoLab (Advisor: Prof. Min-Soo Kim)"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: KAIST (Korea Advanced Institute of Science and Technology)
+        location: Daejeon, South Korea
+        url: https://www.kaist.ac.kr/en/
+        area: School of Computing
+        studyType: M.S.
+        start_date: 2023-03
+        end_date: 2025-02
+        score: "GPA: 3.95 / 4.30"
         highlights:
-          - Description 1.
-          - Description 2.
+          - 'Thesis: "A Legal Article Competition Detection Method using a Case-augmented Mention Graph for Korean Criminal Law"'
+
+      - institution: KAIST (Korea Advanced Institute of Science and Technology)
+        location: Daejeon, South Korea
+        url: https://www.kaist.ac.kr/en/
+        area: School of Computing
+        studyType: B.S.
+        start_date: 2019-03
+        end_date: 2023-02
+        score: "GPA: 3.67 / 4.30"
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
+      - company: KAIST (School of Computing)
+        position: Teaching Assistant — Introduction to Database (CS360)
+        location: Daejeon, South Korea
+        start_date: 2026-03
+        end_date: 2026-06
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
+      - company: KAIST (School of Computing)
+        position: Teaching Assistant — Introduction to Database (CS360)
+        location: Daejeon, South Korea
+        start_date: 2025-03
+        end_date: 2025-06
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+      - company: KAIST (School of Computing)
+        position: Teaching Assistant — Programming Practice
+        location: Daejeon, South Korea
+        start_date: 2024-09
+        end_date: 2024-12
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - company: KAIST (School of Computing)
+        position: Teaching Assistant — Introduction to Algorithm
+        location: Daejeon, South Korea
+        start_date: 2023-03
+        end_date: 2023-06
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: "Teaching Agentic RAG Systems in Database Courses"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - Geonho Lee*
+          - Seonho An*
+          - Gaeun Noh*
+          - Bumsung Baek*
+          - Minjun Kim*
+          - et al.
+          - Min-Soo Kim
+        publisher: SIGCSE TS 2027 (Accepted, Poster)
+        releaseDate: 2027-02
+        summary: Co-first author.
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+      - title: "GraFine: Retrieval-Time Refinement for Efficient Graph RAG over Corpus Graphs"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+          - Seonho An*
+          - Chaejeong Hyun*
+          - Min-Soo Kim
+        publisher: CIKM 2026 (Full Research Paper)
+        releaseDate: 2026-11
+        url: https://dl.acm.org/doi/10.1145/3799682.3840565
+        summary: Co-first author.
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+      - title: "GraphContainer: A Unified Platform for Comparing and Debugging Graph RAG Methods"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - Seonho An*
+          - Chaejeong Hyun*
+          - Min-Soo Kim
+        publisher: Proceedings of the VLDB Endowment (PVLDB), Vol. 19, No. 12 (VLDB 2026 Demo)
+        releaseDate: 2026-08
+        url: https://www.vldb.org/pvldb/vol19/p4550-an.pdf
+        summary: Co-first author.
 
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - title: "Improving Discrete Diffusion Unmasking Policies Beyond Explicit Reference Policies"
+        authors:
+          - Chunsan Hong
+          - Seonho An
+          - Min-Soo Kim
+          - Jong Chul Ye
+        publisher: ICLR 2026
+        releaseDate: 2026-04
+        url: https://openreview.net/forum?id=on6cb46OhD
 
-    Languages:
-      - name: German
-        summary: "Native speaker"
+      - title: "GReX: A Graph Neural Network-Based Rerank-then-Expand Method for Detecting Conflicts Among Legal Articles in Korean Criminal Law"
+        authors:
+          - Seonho An
+          - Young-Yik Rhim
+          - Min-Soo Kim
+        publisher: EMNLP Natural Legal Language Processing (NLLP) Workshop 2025
+        releaseDate: 2025-11
+        url: https://aclanthology.org/2025.nllp-1.30/
 
-      - name: English
-        summary: "Fluent"
+      - title: "PlanRAG: A Plan-then-Retrieval Augmented Generation for Generative Large Language Models as Decision Makers"
+        authors:
+          - Myeonghwa Lee*
+          - Seonho An*
+          - Min-Soo Kim
+        publisher: NAACL 2024 (Main, Long Paper)
+        releaseDate: 2024-06
+        url: https://aclanthology.org/2024.naacl-long.364/
+        summary: Co-first author.
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+      - title: "Apparatus and Method for Retrieval-Augmented Generation Using a Generative Language Model, and Computer-Readable Storage Medium"
+        authors:
+          - Seonho An
+        publisher: PCT Patent
+        releaseDate: 2025-11
+        summary: "생성형 언어 모델을 이용하는 검색 증강 생성 장치 및 방법 및 이를 컴퓨터에서 실행시키기 위한 프로그램이 기록된 컴퓨터로 읽을 수 있는 기록 매체 (PCT)."
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+      - name: GraphContainer
+        summary: A platform designed to unify and visualize diverse Graph RAG workflows.
+        url: https://github.com/asmath472/GraphContainer
+        start_date: 2026-01
+        end_date: Present
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: KiteProject
+        summary: DB/RAG programming assignment developed for the Introduction to Database course at KAIST.
+        start_date: 2025-01
+        end_date: 2026-06
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Awards:
+      - title: Excellent Award, Long-Term Undergraduate Research Program (URP)
+        date: 2022-11
+        awarder: KAIST
+
+      - title: Undergraduate Leadership Diamond Award (Top 4%)
+        date: 2022-01
+        awarder: KAIST
+
+    Skills:
+      - name: Research
+        icon: fa-solid fa-magnifying-glass
+        keywords: "Information Retrieval, RAG / Graph RAG, GNN Training, LLM Agents, Agent Memory"
+
+      - name: Frameworks
+        icon: fa-solid fa-layer-group
+        keywords: "PyTorch, Hugging Face, LangChain"
+
+      - name: Programming Languages
+        icon: fa-solid fa-code
+        keywords: "Python, C/C++, SQL, LaTeX"
+
+      - name: Tools
+        icon: fa-solid fa-wrench
+        keywords: "Linux, Git, Data/Web Visualization"
+
+    Languages:
+      - name: Korean
+        summary: Native
+
+      - name: Japanese
+        summary: Fluent (JLPT N1)
+
+      - name: English
+        summary: Proficient (TOEIC 840)
+
+    Interests:
+      - name: Research Interests
+        icon: fa-solid fa-tag
+        keywords: "Information Retrieval, Advanced RAG, Graph RAG, Agent Memory, Legal AI"
+
+    Volunteer:
+      - company: KAIST Student Culture & Space Committee
+        position: Member & Chairman (2020–2021)
+        location: Daejeon, South Korea
+        start_date: 2019-03
+        end_date: 2021-02
+
+      - company: KAIST Event Preparation Committee
+        position: Accountant for Events
+        location: Daejeon, South Korea
+        start_date: 2019-03
+        end_date: 2020-02
