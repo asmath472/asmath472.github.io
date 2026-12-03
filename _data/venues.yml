@@ -1,23 +1,76 @@
-"SIGCSE TS":
-  url: https://sigcse2027.sigcse.org/
-  color: "#0284c7"
+# ML (Selected)
+"ICLR":
+  url: https://iclr.cc/
+  color: "#047857"
 
-"CIKM":
-  url: https://cikm2026.org/
-  color: "#00369f"
+"ICML":
+  url: https://icml.cc/
+  color: "#047857"
+
+"NeurIPS":
+  url: https://neurips.cc/
+  color: "#047857"
+
+# NLP (Selected)
+"ACL":
+  url: https://www.aclweb.org/
+  color: "#b91c1c"
+
+"EMNLP":
+  url: https://www.aclweb.org/
+  color: "#b91c1c"
+
+"NAACL":
+  url: https://2024.naacl.org/
+  color: "#b91c1c"
+
+# DB (Selected)
+"ICDE":
+  url: https://ieeexplore.ieee.org/xpl/conhome/1000178/all-proceedings
+  color: "#9a3412"
+
+"SIGMOD":
+  url: https://sigmod.org/
+  color: "#9a3412"
+
+"VLDB":
+  url: https://vldb.org/
+  color: "#9a3412"
 
 "PVLDB":
   url: https://www.vldb.org/pvldb/
   color: "#9a3412"
 
-"ICLR":
-  url: https://iclr.cc/
-  color: "#047857"
+# DM-IR (Selected)
+"WWW":
+  url: https://www2026.thewebconf.org/
+  color: "#00369f"
+
+"KDD":
+  url: https://kdd.org/
+  color: "#00369f"
+
+"CIKM":
+  url: https://cikm2026.org/
+  color: "#00369f"
+
+"SIGIR":
+  url: https://sigir.org/
+  color: "#00369f"
+
+"WSDM":
+  url: https://www.wsdm-conference.org/
+  color: "#00369f"
+
+# Non-selected venues (gray)
+"SAC":
+  url: https://www.sigapp.org/sac/sac2027/
+  color: "#6b7280"
+
+"SIGCSE TS":
+  url: https://sigcse2027.sigcse.org/
+  color: "#6b7280"
 
 "EMNLP-NLLP":
   url: https://nllpw.org/
-  color: "#6d28d9"
-
-"NAACL":
-  url: https://2024.naacl.org/
-  color: "#b91c1c"
+  color: "#6b7280"
