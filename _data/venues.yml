@@ -51,7 +51,7 @@
   color: "#00369f"
 
 "CIKM":
-  url: https://cikm2026.org/
+  url: https://cikm2026.diag.uniroma1.it/
   color: "#00369f"
 
 "SIGIR":
@@ -68,9 +68,12 @@
   color: "#6b7280"
 
 "SIGCSE TS":
-  url: https://sigcse2027.sigcse.org/
+  url: https://2027.sigcse-ts.acm.org/
   color: "#6b7280"
 
 "EMNLP-NLLP":
   url: https://nllpw.org/
+  color: "#6b7280"
+
+"Under Review":
   color: "#6b7280"
